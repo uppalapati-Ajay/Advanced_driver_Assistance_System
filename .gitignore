@@ -1,0 +1,5 @@
+node_modules/
+*.pre[0-9]*
+*.part.mp4
+.DS_Store
+*.log
