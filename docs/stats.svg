@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-label="Key numbers"><rect width="1200" height="150" rx="20" fill="#07082a"/><g transform="translate(18,18)" opacity="0"><animate attributeName="opacity" values="0;1" dur=".6s" begin="0.0s" fill="freeze"/>
+<animateTransform attributeName="transform" type="translate" values="18,34;18,18" dur=".6s" begin="0.0s" fill="freeze"/>
+<rect width="216" height="114" rx="16" fill="#12124a" stroke="#38e1ff" stroke-width="2"><animate attributeName="stroke-opacity" values="1;.35;1" dur="3s" begin="0.0s" repeatCount="indefinite"/></rect>
+<text x="108.0" y="62" text-anchor="middle" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="44" font-weight="800" fill="#38e1ff">26</text>
+<text x="108.0" y="94" text-anchor="middle" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="600" fill="#bfc7f5">automated tests pass</text></g><g transform="translate(249,18)" opacity="0"><animate attributeName="opacity" values="0;1" dur=".6s" begin="0.15s" fill="freeze"/>
+<animateTransform attributeName="transform" type="translate" values="249,34;249,18" dur=".6s" begin="0.15s" fill="freeze"/>
+<rect width="216" height="114" rx="16" fill="#12124a" stroke="#a66bff" stroke-width="2"><animate attributeName="stroke-opacity" values="1;.35;1" dur="3s" begin="0.4s" repeatCount="indefinite"/></rect>
+<text x="108.0" y="62" text-anchor="middle" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="44" font-weight="800" fill="#a66bff">6,228</text>
+<text x="108.0" y="94" text-anchor="middle" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="600" fill="#bfc7f5">steps replayed in C++</text></g><g transform="translate(480,18)" opacity="0"><animate attributeName="opacity" values="0;1" dur=".6s" begin="0.3s" fill="freeze"/>
+<animateTransform attributeName="transform" type="translate" values="480,34;480,18" dur=".6s" begin="0.3s" fill="freeze"/>
+<rect width="216" height="114" rx="16" fill="#12124a" stroke="#2ee59d" stroke-width="2"><animate attributeName="stroke-opacity" values="1;.35;1" dur="3s" begin="0.8s" repeatCount="indefinite"/></rect>
+<text x="108.0" y="62" text-anchor="middle" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="44" font-weight="800" fill="#2ee59d">0</text>
+<text x="108.0" y="94" text-anchor="middle" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="600" fill="#bfc7f5">mismatches vs browser</text></g><g transform="translate(711,18)" opacity="0"><animate attributeName="opacity" values="0;1" dur=".6s" begin="0.44999999999999996s" fill="freeze"/>
+<animateTransform attributeName="transform" type="translate" values="711,34;711,18" dur=".6s" begin="0.44999999999999996s" fill="freeze"/>
+<rect width="216" height="114" rx="16" fill="#12124a" stroke="#ffc14d" stroke-width="2"><animate attributeName="stroke-opacity" values="1;.35;1" dur="3s" begin="1.2000000000000002s" repeatCount="indefinite"/></rect>
+<text x="108.0" y="62" text-anchor="middle" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="44" font-weight="800" fill="#ffc14d">7 / 7</text>
+<text x="108.0" y="94" text-anchor="middle" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="600" fill="#bfc7f5">scenarios avoid the crash</text></g><g transform="translate(942,18)" opacity="0"><animate attributeName="opacity" values="0;1" dur=".6s" begin="0.6s" fill="freeze"/>
+<animateTransform attributeName="transform" type="translate" values="942,34;942,18" dur=".6s" begin="0.6s" fill="freeze"/>
+<rect width="216" height="114" rx="16" fill="#12124a" stroke="#ff5db1" stroke-width="2"><animate attributeName="stroke-opacity" values="1;.35;1" dur="3s" begin="1.6s" repeatCount="indefinite"/></rect>
+<text x="108.0" y="62" text-anchor="middle" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="44" font-weight="800" fill="#ff5db1">50 ms</text>
+<text x="108.0" y="94" text-anchor="middle" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="600" fill="#bfc7f5">radar frame period</text></g></svg>
